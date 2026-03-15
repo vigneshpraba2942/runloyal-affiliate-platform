@@ -1,0 +1,25 @@
+<div class="shell">
+  <header class="shell__header">
+    <div class="shell__brand">
+      <span class="shell__logo">RL</span>
+      <div class="shell__titles">
+        <h1>RunLoyal Affiliate Platform</h1>
+        <p>Multi-tenant affiliate management</p>
+      </div>
+    </div>
+    <nav class="shell__nav">
+      <a routerLink="/tenants" routerLinkActive="active">Tenants</a>
+      <a routerLink="/affiliates" routerLinkActive="active">Affiliates</a>
+      <a routerLink="/items" routerLinkActive="active">Items</a>
+      <a routerLink="/campaigns" routerLinkActive="active">Campaigns</a>
+      <a routerLink="/links" routerLinkActive="active">Links</a>
+      <a routerLink="/orders" routerLinkActive="active">Orders</a>
+      <a routerLink="/analytics" routerLinkActive="active">Analytics</a>
+    </nav>
+  </header>
+
+  <main class="shell__main">
+    <router-outlet />
+  </main>
+</div>
+
